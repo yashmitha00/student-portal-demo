@@ -1,0 +1,12 @@
+# student portal demo
+
+This is a basic demo project for a "student portal demo".
+Student name: B.Yashmitha jyothika bhavani
+College name: Aditya Degree College For Women,Kakinada
+Mail: aditya.ac.in@gmail.com
+Phone no: 9704276665
+
+## project overview
+
+the student portal is a web-based application designed to help students manage their academy activities.
+
